@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Bautizo / Invitacion</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<audio id="musica" loop>
+    <source src=".mp3" type="audio/mpeg">
+</audio>
+<button id="btn-musica" onclick="toggleMusica()">▶️ Reproducir musica</button>
+
+<header class="portada">
+
+    <img src=".jpg" alt="Foto del bebe">
+
+    <h1>Mi Bautizo</h1>
+
+    <h2>NOMBRE DEL BEBE</h2>
+
+    <p class="fecha">Sabado 19 de diciembre del 2026</p>
+    <p>¡Acompañame en este dia tan especial!</p>
+    <a href="#confirmar" class="boton">Confirmar asistencia</a>
+</header>
+
+<section class="seccion">
+    <h2> Cuenta regresiva</h2>
+    <p>Faltan para mi gran dia:</p>
+    <div id="cuenta">
+        <div><span id="dias">16</span><br>Dias</div>
+        <div><span id="horas">17</span><br>Horas</div>
+        <div><span id="minutos">25</span><br>Minutos</div>
+        <div><span id="segundos">00</span><br>Segundos</div>
+    </div>
+</section>
+
+<section class="seccion mensaje">
+    <h2>Un mensaje para ti</h2>
+    <p>MENSAJE DE LOS PAPAS: Con mucha alegria y con la bendicion de Dios, te invitamos a celebrar el bautizo de nuestro hijo.</p>
+    <p class="firma">Con amor, sus padres.</p>
+</section>
+
+<section class="seccion">
+    <h2> Mis Papas</h2>
+    <img src=".jpg" alt="Foto de los papas" class="foto-redonda">
+    <p><strong>Papa:</strong> NOMBRE DEL PAPA</p>
+    <p><strong>Mama:</strong> NOMBRE DE LA MAMA</p>
+</section>
+
+<section class="seccion">
+    <h2> Mis Padrinos</h2>
+    <img src=".jpg" alt="Foto de los padrinos" class="foto-redonda">
+    <p><strong>Padrino:</strong> NOMBRE DEL PADRINO</p>
+    <p><strong>Madrina:</strong> NOMBRE DE LA MADRINA</p>
+    <p>Gracias por acompañarme en mi camino de fe.</p>
+</section>
+
+<section class="seccion">
+    <h2> Galeria</h2>
+    <div class="galeria">
+
+        <img src=".jpg" alt="Foto 1">
+        <img src=".jpg" alt="Foto 2">
+        <img src=".jpg" alt="Foto 3">
+        <img src=".jpg" alt="Foto 4">
+    </div>
+</section>
+
+<section class="seccion">
+    <h2> Ceremonia Religiosa</h2>
+    <p><strong>Lugar:</strong> NOMBRE DE LA IGLESIA</p>
+    <p><strong>Direccion:</strong> [DIRECCION DE LA IGLESIA</p>
+    <p><strong>Hora:</strong> [HORA: 3:00 PM</p>
+    <a href="" target="_blank" class="boton"> Ver ubicacion</a>
+    <br><br>
+</section>
+
+<section class="seccion">
+    <h2> Recepcion</h2>
+    <p><strong>Lugar:</strong> NOMBRE DEL SALON</p>
+    <p><strong>Direccion:</strong> DIRECCION</p>
+    <p><strong>Hora:</strong> [HORA, EJEMPLO: 6:00 PM]</p>
+    <a href="" target="_blank" class="boton"> Ver ubicacion</a>
+</section>
+
+<section class="seccion">
+    <h2> Codigo de Vestimenta</h2>
+    <p>Formal / Elegante. Evitar color blanco y beige.</p>
+</section>
+
+<section class="seccion">
+    <h2> Regalos</h2>
+    <p>Si deseas obsequiar algo, te dejamos nuestra mesa de regalos:</p>
+    <a href="" target="_blank" class="boton">Ver mesa de regalos</a>
+</section>
+
+<section class="seccion">
+    <h2>Itinerario</h2>
+    <ul class="itinerario">
+        <li><strong>3:00 PM:</strong> [ACTIVIDAD 1, EJEMPLO: Misa de Bautizo]</li>
+        <li><strong>4:40 PM:</strong> [ACTIVIDAD 2, EJEMPLO: Fotos familiares]</li>
+        <li><strong>6:00 PM:</strong> [ACTIVIDAD 3, EJEMPLO: Recepcion y comida]</li>
+        <li><strong>8:00 PM:</strong> [ACTIVIDAD 4, EJEMPLO: Pastel y brindis]</li>
+        <li><strong>11:00 PM:</strong> [ACTIVIDAD 5, EJEMPLO: Fin del evento]</li>
+    </ul>
+</section>
+
+<section class="seccion">
+    <h2> Recomendacion de Hospedaje</h2>
+    <p><strong>Hotel sugerido:</strong> NOMBRE DEL HOTEL</p>
+    <p><strong>Direccion:</strong> DIRECCION DEL HOTEL</p>
+    <p><strong>Telefono:</strong> TELEFONO DEL HOTEL</p>
+    <a href="" target="_blank" class="boton">Ver hotel</a>
+</section>
+
+<section class="seccion">
+    <h2> Comparte tus fotos</h2>
+    <p>Escanea el codigo y sube tus fotos del evento:</p>
+    <img src="img/qr-fotos.png" alt="QR para subir fotos" class="qr">
+    <p>O entra aqui: <a href="">Ver album de fotos</a></p>
+</section>
+
+<section class="seccion" id="confirmar">
+    <h2> Confirmacion de asistencia</h2>
+    <p>Completa tus datos para confirmar por WhatsApp.</p>
+    <form action="enviar.php" method="POST">
+        <label>Nombre completo:</label>
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required>
+
+        <label>¿Asistiras al bautizo?</label>
+        <select name="asistencia" required>
+            <option value="">Selecciona una opcion</option>
+            <option value="Si asistire">Si asistire</option>
+            <option value="No podre asistir">No podre asistir</option>
+        </select>
+
+        <label>Numero de personas asistentes:</label>
+        <select name="personas" required>
+            <option value="">Selecciona la cantidad</option>
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">4 personas</option>
+            <option value="5">5 personas</option>
+            <option value="6">6 personas</option>
+        </select>
+
+        <button type="submit">Confirmar por WhatsApp</button>
+    </form>
+</section>
+
+<!-- ========== 16. NO FALTES ========== -->
+<footer class="seccion final">
+    <h2>¡No faltes!</h2>
+    <p>Sera un dia muy especial y queremos compartirlo contigo.</p>
+    <p>Con amor, <strong>NOMBRE DEL BEBE</strong> y familia.</p>
+</footer>
+
+<script>
+
+const fechaEvento = new Date(2026, 11, 19, 3, 0, 0);
+
+function actualizarCuenta() {
+    const ahora = new Date();
+    const diferencia = fechaEvento - ahora;
+    if (diferencia <= 0) {
+        document.getElementById("cuenta").innerHTML = "<p>¡Hoy es el gran dia!</p>";
+        return;
+    }
+    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+    const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+    const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+    document.getElementById("dias").textContent = dias;
+    document.getElementById("horas").textContent = horas;
+    document.getElementById("minutos").textContent = minutos;
+    document.getElementById("segundos").textContent = segundos;
+}
+setInterval(actualizarCuenta, 1000);
+actualizarCuenta();
+
+function toggleMusica() {
+    const musica = document.getElementById("musica");
+    const boton = document.getElementById("btn-musica");
+    if (musica.paused) {
+        musica.play();
+        boton.textContent = "⏸️ Pausar musica";
+    } else {
+        musica.pause();
+        boton.textContent = "▶️ Reproducir musica";
+    }
+}
+</script>
+
+</body>
+</html>
