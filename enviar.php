@@ -1,7 +1,7 @@
 <?php
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
-    $telefono = "6182971311";
+    $telefono = "526182971311";
 
     $nombre = trim($_POST["nombre"]);
     $asistencia = $_POST["asistencia"];
