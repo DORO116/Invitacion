@@ -17,7 +17,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $mensaje .= "Personas asistentes: " . $personas;
 
     $mensaje = urlencode($mensaje);
-    $url = "https://wa.me/" . $telefono . "?text=" . $mensaje;
+    $url = "https://wa.me/" . $telefono . 
+        "?text=" . $mensaje;
 
     header("Location: " . $url);
     exit;
