@@ -10,7 +10,7 @@
 <audio id="musica" loop>
     <source src="musica.mp3" type="audio/mpeg">
 </audio>
-<button id="btn-musica" onclick="toggleMusica()">▶️ Reproducir musica</button>
+<button id="btn-musica" onclick="toggleMusica()"> Reproducir musica</button>
 
 <header class="portada">
 
@@ -99,11 +99,11 @@
 <section class="seccion">
     <h2>Itinerario</h2>
     <ul class="itinerario">
-        <li><strong>3:00 PM:</strong> ACTIVIDAD 1: Misa de Bautizo]</li>
-        <li><strong>4:40 PM:</strong> ACTIVIDAD 2: Fotos familiares]</li>
-        <li><strong>6:00 PM:</strong> ACTIVIDAD 3: Recepcion y comida]</li>
-        <li><strong>8:00 PM:</strong> ACTIVIDAD 4: Pastel y brindis]</li>
-        <li><strong>11:00 PM:</strong> ACTIVIDAD 5: Fin del evento]</li>
+        <li><strong>3:00 PM:</strong> ACTIVIDAD 1: Misa de Bautizo</li>
+        <li><strong>4:40 PM:</strong> ACTIVIDAD 2: Fotos familiares</li>
+        <li><strong>6:00 PM:</strong> ACTIVIDAD 3: Recepcion y comida</li>
+        <li><strong>8:00 PM:</strong> ACTIVIDAD 4: Pastel y brindis</li>
+        <li><strong>11:00 PM:</strong> ACTIVIDAD 5: Fin del evento</li>
     </ul>
 </section>
 
@@ -185,10 +185,10 @@ function toggleMusica() {
     const boton = document.getElementById("btn-musica");
     if (musica.paused) {
         musica.play();
-        boton.textContent = "⏸️ Pausar musica";
+        boton.textContent = "Pausar musica";
     } else {
         musica.pause();
-        boton.textContent = "▶️ Reproducir musica";
+        boton.textContent = "Reproducir musica";
     }
 }
 </script>
